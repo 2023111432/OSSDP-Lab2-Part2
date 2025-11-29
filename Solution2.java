@@ -16,6 +16,9 @@
  * 1 <= s.length <= 104
  * s 由小写英文字母组成
  */
+
+//测试通过
+
 class Solution2 {
     public String removeDuplicateLetters(String s) {
         boolean[] vis = new boolean[26];  // 记录字符是否在结果中
